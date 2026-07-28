@@ -487,10 +487,15 @@ a {
     }
 
     .hero-bg img {
-        object-position: center 25%; /* ← смещение (20-40%) */
-    }
+  object-fit: contain; /* Картинка не обрезается, а уменьшается */
+  width: 60%;          /* Ширина логотипа на телефоне (поставь 50% или 70% если нужно) */
+  height: auto;        /* Пропорциональная высота */
+  top: 50%;            /* Выравнивание по центру экрана */
+  left: 50%;
+  transform: translate(-50%, -50%);
+   } 
 
-    .hero h1 {
+     .hero h1 {
         font-size: 28px;
         line-height: 1.3;
     }
